@@ -11,23 +11,61 @@ Desenvolvedor focado em **Back-end** e **Desenvolvimento Mobile**, construindo a
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+## < Habilidades />
 
-**Back-end & Dados**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<div align="center">
 
-**Mobile & Design**
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<table>
+  <tr>
+    <th align="center">💻 Linguagens</th>
+    <th align="center">⚙️ Back-end & Mobile</th>
+    <th align="center">🗄️ Databases</th>
+    <th align="center">☁️ Cloud</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=java,kotlin,python" alt="Java, Kotlin, Python" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=spring,androidstudio" alt="Spring Boot, Android Studio" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" />
+    </td>
+  </tr>
+</table>
 
-**Cloud & DevOps**
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<br />
+
+<table>
+  <tr>
+    <th align="center">📐 Prototipação</th>
+    <th align="center">🚀 Dev & Tools</th>
+    <th align="center">🤖 IA & Produtividade</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,idea,vscode" alt="Git, GitHub, IntelliJ IDEA, VS Code" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=notion" alt="Notion" />
+      <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="46" height="46" alt="Gemini" />
+      <img src="https://cdn.simpleicons.org/googlecalendar/4285F4" width="46" height="46" alt="Google Agenda" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<sub><b>BR</b> Português · Nativo &nbsp;|&nbsp; <b>US</b> Inglês · Intermediário</sub>
+
+</div>
 
 ---
 
