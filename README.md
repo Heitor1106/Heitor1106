@@ -35,7 +35,7 @@ Aplicação mobile voltada para a cidadania ativa, permitindo que moradores regi
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=java,kotlin,python" alt="Java, Kotlin, Python" />
+      <img src="https://skillicons.dev/icons?i=java,python" alt="Java, Python" />
     </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=spring,androidstudio" alt="Spring Boot, Android Studio" />
@@ -79,5 +79,10 @@ Aplicação mobile voltada para a cidadania ativa, permitindo que moradores regi
 
 ### 📫 Onde me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@gmail.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-silva-2ba407364?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heitorsilva1106@gmail.com)
+[![Instagram](https://img.shields.io/badge/-%40SEUUSUARIO-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/heitor_silva1106?lqvp=YjdrYWdodHVsMnJ4)
+
+</div>
