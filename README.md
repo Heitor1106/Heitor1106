@@ -4,24 +4,6 @@ Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, com foco em de
 
 ---
 
-### 🚀 Em que estou trabalhando agora
-
-# 🚧 Tá na Rua
-
-Aplicação mobile voltada para a cidadania ativa, permitindo que moradores registrem, geolocalizem e acompanhem ocorrências de problemas urbanos na cidade em tempo real.
-
-## ✨ Principais Funcionalidades
-- **Registro com Geolocalização:** Mapeamento preciso das ocorrências integrado ao Google Maps.
-- **Autenticação e Privacidade:** Login seguro com JWT e isolamento das solicitações por usuário, seguindo boas práticas da LGPD.
-- **Acompanhamento de Status:** Visualização organizada do andamento das denúncias registradas.
-
-## 🛠️ Tecnologias Utilizadas
-- **Mobile:** Kotlin, Jetpack Compose, Google Maps API
-- **Back-end:** Java, Spring Boot, Spring Security (JWT)
-- **Banco de Dados:** PostgreSQL (Supabase)
-- **Prototipação:** Figma, Canva
----
-
 ## < Habilidades />
 
 <div align="center">
@@ -76,6 +58,26 @@ Aplicação mobile voltada para a cidadania ativa, permitindo que moradores regi
 </div>
 
 ---
+
+### 🚀 Em que estou trabalhando agora
+
+# 🚧 Tá na Rua
+
+Aplicação mobile voltada para a cidadania ativa, permitindo que moradores registrem, geolocalizem e acompanhem ocorrências de problemas urbanos na cidade em tempo real.
+
+## ✨ Principais Funcionalidades
+- **Registro com Geolocalização:** Mapeamento preciso das ocorrências integrado ao Google Maps.
+- **Autenticação e Privacidade:** Login seguro com JWT e isolamento das solicitações por usuário, seguindo boas práticas da LGPD.
+- **Acompanhamento de Status:** Visualização organizada do andamento das denúncias registradas.
+
+## 🛠️ Tecnologias Utilizadas
+- **Mobile:** Kotlin, Jetpack Compose, Google Maps API
+- **Back-end:** Java, Spring Boot, Spring Security (JWT)
+- **Banco de Dados:** PostgreSQL (Supabase)
+- **Prototipação:** Figma, Canva
+---
+
+
 
 ### 📫 Onde me encontrar
 
