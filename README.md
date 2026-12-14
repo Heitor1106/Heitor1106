@@ -41,7 +41,7 @@ Aplicação mobile voltada para a cidadania ativa, permitindo que moradores regi
       <img src="https://skillicons.dev/icons?i=spring,androidstudio" alt="Spring Boot, Android Studio" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase" alt="PostgreSQL, MySQL, Supabase" />
     </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" />
@@ -53,20 +53,17 @@ Aplicação mobile voltada para a cidadania ativa, permitindo que moradores regi
 
 <table>
   <tr>
-    <th align="center">📐 Prototipação</th>
     <th align="center">🚀 Dev & Tools</th>
     <th align="center">🤖 IA & Produtividade</th>
   </tr>
   <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
-    </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=git,github,idea,vscode" alt="Git, GitHub, IntelliJ IDEA, VS Code" />
     </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=notion" alt="Notion" />
       <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="46" height="46" alt="Gemini" />
+      <img src="https://cdn.simpleicons.org/claude/D97757" width="46" height="46" alt="Claude" />
       <img src="https://cdn.simpleicons.org/googlecalendar/4285F4" width="46" height="46" alt="Google Agenda" />
     </td>
   </tr>
