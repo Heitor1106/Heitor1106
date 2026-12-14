@@ -1,14 +1,25 @@
-### Olá, eu sou [Seu Nome] 👋
+### Olá, eu sou Heitor da Silva Lima
 
-Desenvolvedor focado em **Back-end** e **Desenvolvimento Mobile**, construindo aplicações escaláveis e interfaces funcionais. Atualmente graduando em Análise e Desenvolvimento de Sistemas e aprofundando estudos em arquitetura de software, nuvem e ciência de dados.
+Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, com foco em desenvolvimento Back-end. Tenho experiência prática com Java e bancos de dados relacionais (MySQL e PostgreSQL), além de estar aprofundando meus estudos em computação em nuvem com AWS e Google Cloud. Busco uma oportunidade de estágio em desenvolvimento de software para aplicar minha base acadêmica em projetos reais, colaborar em equipe e acelerar minha evolução técnica.
 
 ---
 
 ### 🚀 Em que estou trabalhando agora
-- 🔭 Desenvolvendo o **[Nome do Projeto Principal]** — aplicativo mobile para [breve descrição do problema que ele resolve].
-- 🌱 Aprimorando conhecimentos em **Java com Spring Framework**, **Kotlin** e fundamentos de **Google Cloud**.
-- 💬 Aberto a colaborações em projetos de software, APIs REST e aplicativos Android.
 
+# 🚧 Tá na Rua
+
+Aplicação mobile voltada para a cidadania ativa, permitindo que moradores registrem, geolocalizem e acompanhem ocorrências de problemas urbanos na cidade em tempo real.
+
+## ✨ Principais Funcionalidades
+- **Registro com Geolocalização:** Mapeamento preciso das ocorrências integrado ao Google Maps.
+- **Autenticação e Privacidade:** Login seguro com JWT e isolamento das solicitações por usuário, seguindo boas práticas da LGPD.
+- **Acompanhamento de Status:** Visualização organizada do andamento das denúncias registradas.
+
+## 🛠️ Tecnologias Utilizadas
+- **Mobile:** Kotlin, Jetpack Compose, Google Maps API
+- **Back-end:** Java, Spring Boot, Spring Security (JWT)
+- **Banco de Dados:** PostgreSQL (Supabase)
+- **Prototipação:** Figma, Canva
 ---
 
 ## < Habilidades />
