@@ -83,6 +83,6 @@ Aplicação mobile voltada para a cidadania ativa, permitindo que moradores regi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-silva-2ba407364?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heitorsilva1106@gmail.com)
-[![Instagram](https://img.shields.io/badge/-%40SEUUSUARIO-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/heitor_silva1106?lqvp=YjdrYWdodHVsMnJ4)
+[![Instagram](https://img.shields.io/badge/-%40heitor_silva1106-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/heitor_silva1106?lqvp=YjdrYWdodHVsMnJ4)
 
 </div>
