@@ -2,7 +2,9 @@
 
 Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, em Recife, com foco em desenvolvimento Back-end. Tenho experiência prática com Java, Spring Boot e bancos de dados relacionais (MySQL, PostgreSQL e Supabase), aplicando modelagem de dados, construção de APIs REST, autenticação com JWT e boas práticas de privacidade (LGPD) em projetos desenvolvidos em equipe. Também possuo base em Python, vivência na integração com aplicações mobile (Kotlin) e venho aprofundando meus estudos em computação em nuvem (AWS e Google Cloud) e versionamento com Git/GitHub. Busco uma oportunidade de estágio em desenvolvimento de software para atuar em projetos reais, colaborar com um time técnico e acelerar minha evolução na área.
 
+### English Version
 
+Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused on Back-end development. I have hands-on experience with Java, Spring Boot, and relational databases (MySQL, PostgreSQL and Supabase), applying data modeling, REST API development, JWT authentication, and data privacy best practices (LGPD) in team-based projects. I also have a foundation in Python, experience integrating with mobile applications (Kotlin), and I am deepening my studies in cloud computing (AWS and Google Cloud) and version control with Git/GitHub. I am seeking a software development internship to work on real-world projects, collaborate with a technical team, and accelerate my growth in the field.
 
 ---
 
