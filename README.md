@@ -83,6 +83,7 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
       </div>
       <br />
       <p>Aplicativo mobile de zeladoria urbana colaborativa: o cidadão registra ocorrências geolocalizadas no mapa, com autenticação JWT e foco em privacidade (LGPD).</p>
+      <p>Collaborative urban maintenance mobile app: citizens report geolocated issues on a map, with JWT authentication and a focus on data privacy (LGPD).</p>
       <p>
         <b>Papel:</b> Desenvolvedor Back-end &amp; Banco de Dados<br />
         🎓 Projeto do 4º período — UniFAFIRE (em equipe)<br />
@@ -103,6 +104,8 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
       </div>
       <br />
       <p>Plataforma web para a clínica de nutrição da UniFAFIRE, substituindo planilhas manuais no agendamento de consultas com autenticação e banco relacional.</p>
+      <p>Web platform for UniFAFIRE's nutrition clinic, replacing manual spreadsheets for appointment scheduling with authentication and a relational database.</p>
+      <p>
       <p>
         <b>Papel:</b> Desenvolvedor <br />
         🏆 Destaque "Domínio do Negócio" (2º e 3º período)<br />
@@ -125,6 +128,7 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
       </div>
       <br />
       <p>Jogo educativo 2D voltado para crianças e adolescentes (8 a 12 anos) sobre a preservação do Rio Capibaribe, unindo educação ambiental e abordagem cooperativa em Python com Pygame.</p>
+      <p>2D educational game for children and teenagers (ages 8 to 12) about preserving the Capibaribe River, combining environmental education and a cooperative approach in Python with Pygame.</p>
       <p>
         <b>Papel:</b> Desenvolvedor, Trilha Sonora e Testes<br />
         🎓 Projeto do 1º período — UniFAFIRE (em equipe)<br />
