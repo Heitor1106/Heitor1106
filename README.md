@@ -7,6 +7,7 @@ Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, em Recife, com
 Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused on Back-end development. I have hands-on experience with Java, Spring Boot, and relational databases (MySQL, PostgreSQL and Supabase), applying data modeling, REST API development, JWT authentication, and data privacy best practices (LGPD) in team-based projects. I also have a foundation in Python, experience integrating with mobile applications (Kotlin), and I am deepening my studies in cloud computing (AWS and Google Cloud) and version control with Git/GitHub. I am seeking a software development internship to work on real-world projects, collaborate with a technical team, and accelerate my growth in the field.
 
 
+
 ### 📫 Onde me encontrar
 
 <div align="center">
@@ -16,7 +17,8 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
 [![Instagram](https://img.shields.io/badge/-%40heitor_silva1106-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/heitor_silva1106?lqvp=YjdrYWdodHVsMnJ4)
 
 </div>
----
+
+
 
 ## < Habilidades />
 
@@ -104,7 +106,7 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
       <br />
       <p>Plataforma web para a clínica de nutrição da UniFAFIRE, substituindo planilhas manuais no agendamento de consultas com autenticação e banco relacional.</p>
       <p>
-        <b>Papel:</b> [Seu papel no projeto]<br />
+        <b>Papel:</b> Desenvolvedor <br />
         🏆 Destaque "Domínio do Negócio" (2º e 3º período)<br />
         <b>Período:</b> Junho a Dezembro 2025 | Fevereiro a Junho 2026
       </p>
@@ -126,7 +128,7 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
       <br />
       <p>Jogo educativo 2D voltado para crianças e adolescentes (8 a 12 anos) sobre a preservação do Rio Capibaribe, unindo educação ambiental e abordagem cooperativa em Python com Pygame.</p>
       <p>
-        <b>Papel:</b> [Seu papel no projeto]<br />
+        <b>Papel:</b> Desenvolvedor, Trilha Sonora e Testes<br />
         🎓 Projeto do 1º período — UniFAFIRE (em equipe)<br />
         <b>Período:</b> Fevereiro a Junho 2025
       </p>
