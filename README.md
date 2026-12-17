@@ -59,23 +59,75 @@ Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, com foco em de
 
 ---
 
-### 🚀 Em que estou trabalhando agora
+## < Projetos />
 
-# 🚧 Tá na Rua
-
-Aplicação mobile voltada para a cidadania ativa, permitindo que moradores registrem, geolocalizem e acompanhem ocorrências de problemas urbanos na cidade em tempo real.
-
-## ✨ Principais Funcionalidades
-- **Registro com Geolocalização:** Mapeamento preciso das ocorrências integrado ao Google Maps.
-- **Autenticação e Privacidade:** Login seguro com JWT e isolamento das solicitações por usuário, seguindo boas práticas da LGPD.
-- **Acompanhamento de Status:** Visualização organizada do andamento das denúncias registradas.
-
-## 🛠️ Tecnologias Utilizadas
-- **Mobile:** Kotlin, Jetpack Compose, Google Maps API
-- **Back-end:** Java, Spring Boot, Spring Security (JWT)
-- **Banco de Dados:** PostgreSQL (Supabase)
-- **Prototipação:** Figma, Canva
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/🚧_T%C3%81_NA_RUA-F2B705?style=for-the-badge" alt="Tá na Rua" />
+      </div>
+      <br />
+      <p>Aplicativo mobile de zeladoria urbana colaborativa: o cidadão registra ocorrências geolocalizadas no mapa, com autenticação JWT e foco em privacidade (LGPD).</p>
+      <p>
+        <b>Papel:</b> Desenvolvedor Back-end &amp; Banco de Dados<br />
+        🎓 Projeto do 4º período — UniFAFIRE (em equipe)<br />
+        <b>Período:</b> Setembro a Dezembro 2026
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=java,spring,postgres,supabase,kotlin" height="40" alt="Java, Spring Boot, PostgreSQL, Supabase, Kotlin" />
+      </p>
+      <p>
+        <a href="https://github.com/Heitor1106/TaNaRua">
+          <img src="https://img.shields.io/badge/REPOSIT%C3%93RIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Tá na Rua" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/🥗_CONNECTNUTRI-2E8B57?style=for-the-badge" alt="ConnectNutri" />
+      </div>
+      <br />
+      <p>Plataforma web para a clínica de nutrição da UniFAFIRE, substituindo planilhas manuais no agendamento de consultas com autenticação e banco relacional.</p>
+      <p>
+        <b>Papel:</b> [Seu papel no projeto]<br />
+        🏆 Destaque "Domínio do Negócio" (2º e 3º período)<br />
+        <b>Período:</b> Junho a Dezembro 2025 | Fevereiro a Junho 2026
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=html,css,js,postgres,supabase" height="40" alt="HTML, CSS, JavaScript, PostgreSQL, Supabase" />
+      </p>
+      <p>
+        <a href="https://github.com/15224469/Connect_Nutri">
+          <img src="https://img.shields.io/badge/REPOSIT%C3%93RIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório ConnectNutri" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://img.shields.io/badge/🌊_CAPIBARIVER-0077B6?style=for-the-badge" alt="Capibariver" />
+      </div>
+      <br />
+      <p>Jogo educativo 2D voltado para crianças e adolescentes (8 a 12 anos) sobre a preservação do Rio Capibaribe, unindo educação ambiental e abordagem cooperativa em Python com Pygame.</p>
+      <p>
+        <b>Papel:</b> [Seu papel no projeto]<br />
+        🎓 Projeto do 1º período — UniFAFIRE (em equipe)<br />
+        <b>Período:</b> Fevereiro a Junho 2025
+      </p>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,git,github" height="40" alt="Python, Git, GitHub" />
+      </p>
+      <p>
+        <a href="https://github.com/LeonardoRDA1604/Projeto-Capibariver">
+          <img src="https://img.shields.io/badge/REPOSIT%C3%93RIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Capibariver" />
+        </a>
+      </p>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 
 
