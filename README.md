@@ -6,6 +6,16 @@ Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, em Recife, com
 
 Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused on Back-end development. I have hands-on experience with Java, Spring Boot, and relational databases (MySQL, PostgreSQL and Supabase), applying data modeling, REST API development, JWT authentication, and data privacy best practices (LGPD) in team-based projects. I also have a foundation in Python, experience integrating with mobile applications (Kotlin), and I am deepening my studies in cloud computing (AWS and Google Cloud) and version control with Git/GitHub. I am seeking a software development internship to work on real-world projects, collaborate with a technical team, and accelerate my growth in the field.
 
+
+### 📫 Onde me encontrar
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-silva-2ba407364?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heitorsilva1106@gmail.com)
+[![Instagram](https://img.shields.io/badge/-%40heitor_silva1106-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/heitor_silva1106?lqvp=YjdrYWdodHVsMnJ4)
+
+</div>
 ---
 
 ## < Habilidades />
@@ -132,15 +142,3 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
     <td width="50%"></td>
   </tr>
 </table>
-
-
-
-### 📫 Onde me encontrar
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-silva-2ba407364?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heitorsilva1106@gmail.com)
-[![Instagram](https://img.shields.io/badge/-%40heitor_silva1106-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/heitor_silva1106?lqvp=YjdrYWdodHVsMnJ4)
-
-</div>
