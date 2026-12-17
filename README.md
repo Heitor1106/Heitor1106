@@ -8,7 +8,7 @@ Systems Analysis and Development student at UniFAFIRE in Recife, Brazil, focused
 
 
 
-### 📫 Onde me encontrar
+### < Onde me encontrar />
 
 <div align="center">
 
