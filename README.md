@@ -1,6 +1,8 @@
-#### Olá, eu sou Heitor da Silva Lima
+# Olá, eu sou Heitor da Silva Lima
 
-Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, com foco em desenvolvimento Back-end. Tenho experiência prática com Java e bancos de dados relacionais (MySQL e PostgreSQL), além de estar aprofundando meus estudos em computação em nuvem com AWS e Google Cloud. Busco uma oportunidade de estágio em desenvolvimento de software para aplicar minha base acadêmica em projetos reais, colaborar em equipe e acelerar minha evolução técnica.
+Estudante de Análise e Desenvolvimento de Sistemas na UniFAFIRE, em Recife, com foco em desenvolvimento Back-end. Tenho experiência prática com Java, Spring Boot e bancos de dados relacionais (MySQL, PostgreSQL e Supabase), aplicando modelagem de dados, construção de APIs REST, autenticação com JWT e boas práticas de privacidade (LGPD) em projetos desenvolvidos em equipe. Também possuo base em Python, vivência na integração com aplicações mobile (Kotlin) e venho aprofundando meus estudos em computação em nuvem (AWS e Google Cloud) e versionamento com Git/GitHub. Busco uma oportunidade de estágio em desenvolvimento de software para atuar em projetos reais, colaborar com um time técnico e acelerar minha evolução na área.
+
+
 
 ---
 
